@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eş daveti · Duenda</title>
+<meta name="description" content="Eşin seni Duenda'da çağırıyor.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F5F0E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E131D" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .code { display: inline-block; font-size: clamp(30px, 9vw, 40px); font-weight: 800; letter-spacing: .14em; margin: 4px 0 2px; padding: 10px 18px; background: var(--surface); border: 1px dashed var(--accent-soft); border-radius: 12px; color: var(--text); font-variant-numeric: tabular-nums; }
+  .note { font-size: 14px; color: var(--text3); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="../tr/"><img src="../img/icon-96.png" alt="" width="40" height="40"><span class="name">Duenda</span></a>
+</header>
+<main>
+<div class="hello">
+  <img src="../img/duenda-happy.webp" alt="" width="112" height="112">
+  <div class="bubble"><span class="who">Duenda</span><p>Biri seni bekliyor! · Someone is waiting for you!</p></div>
+</div>
+<p class="eyebrow">Eş daveti · <span lang="en">Partner invite</span></p>
+<h1 id="title">Eşin seni Duenda'da çağırıyor!</h1>
+<p class="lede" id="lede">Duenda yüklüyse aşağıdan aç: Duenda onaylayıp onaylamadığını soracak. Yüklü değilse indir, eşleşme ekranında bu kodu yaz. Davet 24 saat geçerli ve tek kullanımlık. · If Duenda is installed, open it below and confirm. The invite is valid for 24 hours and works once.</p>
+<p class="eyebrow">Davet kodun · <span lang="en">Your invite code</span></p>
+<p class="code" id="code">———</p>
+<div class="row">
+  <a id="open" class="btn primary" href="#">Duenda'da aç · Open in Duenda</a>
+  <button id="copy" class="btn" type="button">Kodu kopyala · Copy code</button>
+</div>
+<p class="note" id="copied" hidden>Kopyalandı! · Copied!</p>
+<p class="note">Yakında App Store'da. Şimdilik Duenda TestFlight'ta: TestFlight daveti için seni çağıran eşine yaz.<br>
+Coming soon to the App Store. For now Duenda is on TestFlight: ask your partner for a TestFlight invite.</p>
+<p class="note">Eşleşince ortak planlarınızı ve ortak defterinizi birlikte kullanırsınız. Neyi paylaşacağını her zaman sen seçersin; "eşim görmesin" dediğin kayıtlar sende kalır.<br>
+Once paired you share plans and a shared notebook. You always choose what to share.</p>
+</main>
+</div>
+<script>
+  // Eş davet linki: https://duenda.app/p/<KOD> (404.html buraya yönlendirir) ya da /p/?code=<KOD>.
+  // Uygulama "duenda://open/p?code=<KOD>" ile açılır ve eşleşmeyi onaylatır; yüklü değilse kod eşleşme ekranında yazılır.
+  (function () {
+    var params = new URLSearchParams(location.search);
+    var raw = (params.get('code') || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+    var codeEl = document.getElementById('code');
+    var open = document.getElementById('open');
+    if (!/^[A-Z0-9]{6}$/.test(raw)) {
+      codeEl.textContent = '—';
+      open.removeAttribute('href');
+      document.getElementById('copy').disabled = true;
+      return;
+    }
+    var pretty = raw.slice(0, 3) + '-' + raw.slice(3);
+    var shareText = 'Duenda eş davet kodu: ' + pretty + ' https://duenda.app/p/' + raw;
+    codeEl.textContent = pretty;
+    var url = 'duenda://open/p?code=' + raw;
+    open.href = url;
+
+    function copy() {
+      var done = function () { document.getElementById('copied').hidden = false; };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareText).then(done, function () {});
+      }
+    }
+    document.getElementById('copy').addEventListener('click', copy);
+    open.addEventListener('click', copy);
+    // Sayfa açılınca kodu panoya kopyalamayı dene (tarayıcı izin verirse), sonra uygulamayı aç.
+    try { copy(); } catch (e) {}
+    setTimeout(function () { location.href = url; }, 400);
+  })();
+</script>
+</body>
+</html>

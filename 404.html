@@ -16,6 +16,8 @@
   (function () {
     var m = location.pathname.match(/^\/f\/([A-Za-z0-9-]{6,7})\/?$/);
     if (m) location.replace('/f/?code=' + m[1].replace('-', ''));
+    var p = location.pathname.match(/^\/p\/([A-Za-z0-9-]{6,7})\/?$/);
+    if (p) location.replace('/p/?code=' + p[1].replace('-', ''));
   })();
 </script>
 </head>
