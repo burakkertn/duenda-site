@@ -122,3 +122,5 @@ tr:last-child td { border-bottom: 0; }
 footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 13.5px; color: var(--text3); display: flex; flex-wrap: wrap; gap: 8px 18px; }
 footer a { color: var(--text3); }
 footer a:hover { color: var(--text); }
+
+.attrib { margin: 14px 0 0; font-size: 12.5px; line-height: 1.5; color: var(--text3); }
