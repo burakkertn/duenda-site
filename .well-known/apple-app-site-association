@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "4YUGU68A7Y.app.duenda.ios",
+        "paths": ["/p/*", "/f/*", "/g/*"],
+        "appIDs": ["4YUGU68A7Y.app.duenda.ios"],
+        "components": [
+          { "/": "/p/*", "comment": "Eş daveti" },
+          { "/": "/f/*", "comment": "Arkadaş daveti" },
+          { "/": "/g/*", "comment": "Oyun daveti" }
+        ]
+      }
+    ]
+  }
+}
