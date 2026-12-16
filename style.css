@@ -46,6 +46,14 @@ header.top { display: flex; align-items: center; justify-content: space-between;
 .lang { font-size: 14px; font-weight: 600; color: var(--text2); text-decoration: none; border: 1px solid var(--border); background: var(--surface); padding: 7px 14px; border-radius: 999px; white-space: nowrap; }
 .lang:hover { color: var(--text); }
 
+/* Gizlilik: dil listesi (6 dil). */
+.langs { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; min-width: 0; }
+header.top:has(.langs) { flex-wrap: wrap; }
+@media (max-width: 640px) { header.top:has(.langs) .langs { flex-basis: 100%; justify-content: flex-start; } }
+.langs a { font-size: 13px; font-weight: 600; color: var(--text2); text-decoration: none; border: 1px solid var(--border); background: var(--surface); padding: 5px 10px; border-radius: 999px; white-space: nowrap; }
+.langs a:hover { color: var(--text); }
+.langs a[aria-current="page"] { color: var(--text); border-color: var(--accent); }
+
 /* Duenda+: artı işareti hafif yukarıda (uygulamadaki gibi). */
 .plus-name { white-space: nowrap; }
 .plus-name sup { font-size: .72em; font-weight: 800; color: var(--plus); line-height: 0; vertical-align: .55em; margin-left: .04em; }

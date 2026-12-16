@@ -11,20 +11,25 @@
 <link rel="icon" type="image/png" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="en" href="privacy.html">
 <link rel="alternate" hreflang="tr" href="tr/gizlilik.html">
+<link rel="alternate" hreflang="de" href="de/datenschutz.html">
+<link rel="alternate" hreflang="es" href="es/privacidad.html">
+<link rel="alternate" hreflang="pt-BR" href="pt-br/privacidade.html">
+<link rel="alternate" hreflang="ja" href="ja/privacy.html">
 </head>
 <body>
 <div class="wrap">
 <header class="top">
   <a class="brand" href="./"><img src="img/icon-96.png" alt="" width="40" height="40"><span class="name">Duenda</span></a>
-  <a class="lang" href="tr/gizlilik.html" hreflang="tr">Türkçe</a>
+  <nav class="langs"><a href="privacy.html" hreflang="en" aria-current="page">English</a> <a href="tr/gizlilik.html" hreflang="tr">Türkçe</a> <a href="de/datenschutz.html" hreflang="de">Deutsch</a> <a href="es/privacidad.html" hreflang="es">Español</a> <a href="pt-br/privacidade.html" hreflang="pt-BR">Português</a> <a href="ja/privacy.html" hreflang="ja">日本語</a></nav>
 </header>
 <main>
 
 <p class="eyebrow">Privacy policy</p>
 <h1>Your data is yours</h1>
 <p class="lede">Duenda is an agenda for your notes, to-dos, wishlist, books and places, on your own or with your partner. This page explains what data we keep and why, who we share it with, and how to delete it.</p>
-<p class="updated">Last updated: December 3, 2026</p>
+<p class="updated">Last updated: December 16, 2026</p>
 
 <div class="card summary">
   <p><strong>In short</strong></p>
@@ -33,6 +38,8 @@
     <li>We keep only what the app needs to work.</li>
     <li>Your data is stored on servers in Finland (European Union). Database backups are encrypted and kept for 30 days.</li>
     <li>Outside services get only the minimum they need: the text you type for book and place search (the latter goes to Apple). Never your name or email.</li>
+    <li>Your location reaches our server only if you turn on sharing with your partner. It is encrypted, only your partner sees it, and it is deleted within 10 days at most.</li>
+    <li>Your photos stay on your phone. Photos you send to your partner travel end-to-end encrypted; we cannot open them.</li>
     <li>You can delete your account from inside the app with one tap.</li>
   </ul>
 </div>
@@ -55,6 +62,12 @@
     <tr><td data-label="Data"><strong>Life:</strong> weight entries, goal and height; water goal and glasses</td><td data-label="Why">Showing your weight and water tracking and setting up reminders. You decide whether your partner sees your weight entries (see section 3); your water entries are personal unless you choose to share them in Settings (see section 3).</td></tr>
     <tr><td data-label="Data"><strong>Library:</strong> the title, author, year, publisher, ISBN, cover number and page count of books you add; reading status (up next, reading, read), start and finish dates, your rating and note</td><td data-label="Why">Keeping your reading list and shelf. When you search for a book, your search text or ISBN is sent from our server to <strong>Open Library</strong> (Internet Archive); your name, email or account details are never sent. The details of the book you pick are copied into your library. Book covers load on your phone directly from Open Library (covers.openlibrary.org), so Open Library may see your device's IP address. You can add a book by hand if it isn't found. Your library is personal (see section 3).</td></tr>
     <tr><td data-label="Data"><strong>Places and map:</strong> the name, type, city, country, map link and map position (latitude/longitude) of places you add</td><td data-label="Why">Showing your places in a list and on a map. The map is shown with Apple Maps. To find where a place is when its position is unknown, the place name and city are sent to Apple from your phone (Apple place search). When you search for a place while adding it, what you type is sent to Apple from your phone to show suggestions; the same applies when you press and hold on the map (the point's address is looked up with Apple). When you paste a short map link, our server connects only to Google or Apple Maps to open it. <strong>Device location:</strong> for Places → Nearby, iOS asks for location permission ("while using the app"). If you allow it, your location is used only on your phone to sort your saved places by distance; it is not sent to our servers and not stored. If you decline, the rest of the app keeps working; you can turn the permission off any time in iOS Settings.</td></tr>
+    <tr><td data-label="Data"><strong>Location sharing with your partner</strong> (only if you turn it on): your latest location (latitude/longitude), its accuracy, when it was taken, your heading, your battery level (rounded to 5%; you can turn it off) and, if you choose, a short status (such as "On the move", "At a café", "Home")</td><td data-label="Purpose">So your partner can see you in Places → Partner and in the Home Screen widget. It is off by default; each partner turns it on for themselves and can choose 1 hour, until the end of the day, or no end. Only the person you are paired with sees it; your friends, game opponents and the Duenda team cannot. The status is worked out on your phone (iOS Motion permission is requested only while this setting is on); only the result goes to the server, never raw motion data. Places you mark as Home and Work are kept only on this phone. The "Always" location permission is optional: if you allow it, your location is updated while the app is closed only when you move a meaningful distance or arrive somewhere. When your partner taps "Refresh location", a silent notification reaches your phone; nothing appears on your screen. You are not notified when your partner looks at your location.</td></tr>
+    <tr><td data-label="Data"><strong>Day route</strong> (a separate setting; only if you turn it on): your location points during the day (latitude/longitude, accuracy, speed, type of movement and time)</td><td data-label="Purpose">To show you and your partner the day's route, distance and time. It is off by default and is a separate consent from location sharing; while it is off, not a single point is kept. Your partner sees only points recorded while sharing and recording are on. You can delete your own route history at any time. <strong>Route photos</strong> (photos you pin to your route) stay only on your phone and are never sent to our server or your partner. <strong>Route card:</strong> the image you create to share is drawn on your phone; the first and last 200 metres are trimmed and no address or place name is written. You choose who gets the card in the iOS share sheet. The card's map background comes from Apple Maps (so the area of the route is sent to Apple).</td></tr>
+    <tr><td data-label="Data"><strong>Photos:</strong> photos you add to notes and Notebook pages</td><td data-label="Purpose">Photos are stored on your phone; location and device details (EXIF) are removed before they are saved. A photo added to a shared note is sent to your partner <strong>end-to-end encrypted</strong>: it is encrypted on your phone with a key only your partner's phone can open; our server holds only the encrypted copy for a short time and cannot see its contents. The encrypted copy is deleted from the server as soon as your partner's phone receives it, and after 30 days at the latest if it never does. If photo backup is on (the default), your photos are copied to your own iCloud Drive; that backup is held by Apple and we cannot access it. Camera and photo library permission is requested only when you take or pick a photo.</td></tr>
+    <tr><td data-label="Data"><strong>Films:</strong> films you add to your watchlist (TMDB number, title, year, poster, overview, genres), whether you watched them, and your ratings</td><td data-label="Purpose">To keep your watchlist and show films now in cinemas. The text you type to search for a film, and your language and country, are sent to TMDB (The Movie Database) through our server; your name, email or account details are never sent. Film posters load on your phone directly from TMDB (image.tmdb.org), so TMDB may see your device's IP address. Your film list is shared with your partner.</td></tr>
+    <tr><td data-label="Data"><strong>Phone calendar</strong> (only if you turn it on)</td><td data-label="Purpose">To show the events in your phone's calendar in Plans. Events are read only on your phone; they are never sent to our server or your partner. Duenda never changes your phone's calendar. Public holidays are built into the app.</td></tr>
+    <tr><td data-label="Data"><strong>Play with a stranger</strong> (Duenda+; only if you turn it on): the game name you choose, your profile icon, a country flag taken from your phone's region setting, match records and games; whether you accept calls</td><td data-label="Purpose">To play a game with someone you don't know. Your opponent sees only your game name, icon and country flag; never your real name, username, email, partner or any other data. There is no chat, only preset reactions. You can report and block a person; you will never be matched with someone you blocked. If you accept calls, you may get an anonymous notification when someone is looking for an opponent (never between 23:00 and 08:00); these call records are deleted after 24 hours.</td></tr>
     <tr><td data-label="Data"><strong>Games with friends:</strong> the friendship link, invite codes (valid 7 days, single use), the games and score between you</td><td data-label="Why">Playing games with friends. A friend only sees your name, avatar, online status (you can turn this off in Settings) and the games between you; they never see your notes, lists, email, username or anything about your partner. Your partner doesn't see your games with friends either. Removing a friend or deleting your account deletes the games and score between you.</td></tr>
     <tr><td data-label="Data"><strong>Reports and blocking:</strong> when you report a friend, the reason you pick (harassment, inappropriate content, spam or other), what you write, both people's display name, username and user ID, your email address so we can reply, and whether you also blocked them; the list of people you've blocked</td><td data-label="Why">Reviewing objectionable content and behavior and closing accounts when needed; stopping someone you blocked from becoming your friend again. A report is stored on our server and emailed to <a class="mail" href="mailto:destek@duenda.app">destek@duenda.app</a> via Resend; we review it within 24 hours. The person you report doesn't see who reported them. Blocking removes the friendship and deletes the games and score between you, and neither of you can accept the other's invites; you can unblock in Settings → Blocked people.</td></tr>
     <tr><td data-label="Data"><strong>Wishlist and Notebook:</strong> product links, names, images and prices <strong>you type yourself</strong> (and the date you typed them); text and links you send with Share → Duenda from other apps or paste from the clipboard, and short notes you write on notebook pages</td><td data-label="Why">Keeping your lists. Duenda does not track prices automatically and uses no third-party data provider for product prices. When you paste a link, the page is opened <strong>once</strong>, from your phone or our server, to show its title and image (our server only connects to public internet addresses); the link is not checked again afterwards. Your name, email or account details are not sent to those sites, but the site you open can see the IP address of your phone or our server.</td></tr>
@@ -67,7 +80,7 @@
     <tr><td data-label="Data"><strong>Server logs and server health:</strong> IP address and request time; server CPU, memory and disk usage readings</td><td data-label="Why">Security (e.g. blocking password-guessing attacks) and keeping the service running. Logs are kept briefly and rotated automatically; sensitive values in error records (email addresses, tokens, IP addresses) are masked. The server health readings are numbers about the machine and contain no personal data.</td></tr>
   </tbody>
 </table></div>
-<p><strong>We don't collect</strong> your location on our servers, contacts, photos, calendar data or advertising ID, and we don't track you across other apps or websites. A city or map link you add to a place is only what you typed.</p>
+<p><strong>We don't collect</strong> your contacts, phone calendar, microphone or health data, or advertising ID; a readable copy of your photos; or your location unless you turn on sharing with your partner. We use no crash-reporting or analytics service, and we don't track you across other apps or websites. A city or map link you add to a place is only what you typed.</p>
 
 <h2>3. Sharing with your partner</h2>
 <p>In couple mode, notes, to-dos, reminders, income and expense entries, places and game scores live in a shared space that both of you can see and edit. Each entry shows who added it.</p>
@@ -76,6 +89,8 @@
 <p><strong>Library:</strong> your library is personal. Only you can change or delete the books you add; your partner can see your library but can't change it. If you like, you can hide your library from your partner with "Hide my library from my partner" in Settings → Sharing with my partner; while it's on, the server never sends your books to your partner and no notifications about books you add go to your partner.</p>
 <p><strong>Income &amp; expenses, weight and water:</strong> in Settings → Sharing with my partner you decide whether your partner sees the income/expense entries you add, your weight entries (including goal and height) and your water tracking. <strong>For new accounts all of these are off by default</strong> (accounts created before version 0.5.3 keep the setting they already had). When it's off, the server never sends these to your partner and no notifications about them go to your partner.</p>
 <p><strong>Period tracking:</strong> by default only you can see your entries. You decide whether your partner sees them in Settings → Period tracking → "Let my partner see it"; when it's off, the server never sends these entries to your partner. Friends can never see them.</p>
+
+<p><strong>Location and route:</strong> your location and day route are visible only if you turn them on, and only to your partner; you don't see your partner's location unless they turn it on too. You can turn sharing off at any time in Places → Partner or in Settings. When you unpair or delete your account, sharing ends for both of you straight away and the location records are deleted; consent never carries over to a new partner.</p>
 
 <h2>4. How we use your data</h2>
 <ul>
@@ -96,12 +111,13 @@
     <tr><td data-label="Provider">Google</td><td data-label="Purpose">Sign in with Google (only if you choose it; verifying your sign-in)</td><td data-label="Location">USA</td></tr>
     <tr><td data-label="Provider">Apple</td><td data-label="Purpose">Sign in with Apple, the Duenda+ subscription (App Store / StoreKit: purchase and transaction record), phone notifications (Apple Push Notification service) and maps (Apple Maps and place search: the place name, city and the search text you type are sent from your phone to Apple). A notification only contains a title, a short text and where to open in the app.</td><td data-label="Location">USA</td></tr>
     <tr><td data-label="Provider">Resend</td><td data-label="Purpose">Email verification, password reset and account deletion emails (only your email address and the code); server alert emails to the developer that contain no user data; delivering the feedback and reports you send to our support address.</td><td data-label="Location">Ireland (EU)</td></tr>
+    <tr><td data-label="Provider">TMDB (The Movie Database)</td><td data-label="Purpose">Film search, film details and films now in cinemas. Your search text, language and country are sent from our server; your name, email or account details are never sent. Posters load directly on your phone.</td><td data-label="Location">USA</td></tr>
     <tr><td data-label="Provider">Open Library (Internet Archive)</td><td data-label="Purpose">Book search. Your search text or ISBN is sent from our server; your name, email or account details are never sent. Book covers load directly on your phone.</td><td data-label="Location">USA</td></tr>
   </tbody>
 </table></div>
 
 <h2>6. Where your data is stored</h2>
-<p>Your data is kept on servers in Finland (European Union). If you use Duenda from Türkiye, this means your data is transferred abroad. Some providers in the table above (Apple, Google, Open Library, Cloudflare, GitHub) may be in the USA or other countries. They receive only the minimum needed to provide the service (e.g. search text, sign-in verification, notifications). Your personal data is never shared with any provider for advertising.</p>
+<p>Your data is kept on servers in Finland (European Union). If you use Duenda from Türkiye, this means your data is transferred abroad. Some providers in the table above (Apple, Google, Open Library, TMDB, Cloudflare, GitHub) may be in the USA or other countries. They receive only the minimum needed to provide the service (e.g. search text, sign-in verification, notifications). Your personal data is never shared with any provider for advertising.</p>
 
 <h2>7. How long we keep it</h2>
 <ul>
@@ -111,6 +127,8 @@
   <li><strong>Subscription record</strong> (product, status, period dates, transaction ID) is kept with your account and deleted with your other personal data when you delete your account. The subscription itself lives with Apple and is not cancelled by deleting your account (see section 8).</li>
   <li><strong>Reports</strong> are permanently deleted from our server 2 years after they are made. If the reporting or reported account is deleted before then, the report is kept until the end of that period; the link to the account is then removed and only the reported person's display name at the time of the report remains. <strong>Blocks</strong> are deleted when either account is deleted.</li>
   <li><strong>Backups:</strong> nightly database backups are kept for 7 days on our server and for 30 days, encrypted, at Cloudflare R2 (Europe); the hosting provider also keeps rotating full-disk backups of the server for a few days. When you delete your account, your data is removed from the live database immediately and disappears from backups <strong>within 30 days at the latest</strong>. Backups are used only for disaster recovery and are not otherwise accessed.</li>
+  <li><strong>Location:</strong> your latest location is deleted if it is not updated for 10 days; route points are deleted after 10 days. Both are deleted straight away when you turn sharing off, unpair or delete your account.</li>
+  <li><strong>Encrypted photos sent to your partner</strong> are deleted from the server as soon as your partner's phone receives them, and after 30 days at the latest. Photos on your phone stay there until you delete them.</li>
   <li><strong>Expired session tokens</strong> are deleted within 7 days.</li>
   <li><strong>Device push tokens</strong> are deleted when you sign out, turn notifications off, or Apple reports the token is no longer valid.</li>
   <li><strong>Email codes</strong> expire after 15 minutes.</li>
@@ -126,7 +144,7 @@
 </ul>
 
 <h2>9. Security</h2>
-<p>All connections are encrypted (HTTPS). Passwords are irreversibly hashed. Each user and couple can only access the data in their own space, and the server never sends your partner the records you have hidden from them. Session keys are kept in your device's secure storage (iOS Keychain) and only a hash is stored on the server. Face ID / Touch ID checks happen on your phone. No system can be perfectly secure; if you notice a security problem, email <a class="mail" href="mailto:destek@duenda.app">destek@duenda.app</a>.</p>
+<p>All connections are encrypted (HTTPS). Passwords are irreversibly hashed. Each user and couple can only access the data in their own space, and the server never sends your partner the records you have hidden from them. Session keys are kept in your device's secure storage (iOS Keychain) and only a hash is stored on the server. Face ID / Touch ID checks happen on your phone. Location and route records are stored encrypted in the database (AES-256-GCM) and are never written to any log. Photos sent to your partner are end-to-end encrypted (X25519, ChaCha20-Poly1305); the key that decrypts them exists only on your partner's phone. The key for location encryption is held on our server, so location is not end-to-end encrypted. No system can be perfectly secure; if you notice a security problem, email <a class="mail" href="mailto:destek@duenda.app">destek@duenda.app</a>.</p>
 
 <h2>10. Children</h2>
 <p>Duenda is not intended for children under 13 (16 in the EU). If a date of birth is entered at sign-up, people under 13 can't create an account. If we learn that someone under that age has an account, we will delete it. If you think your child has an account, email <a class="mail" href="mailto:destek@duenda.app">destek@duenda.app</a>. Purchases of Duenda+ by minors are subject to the Apple Account and Apple's family settings.</p>
@@ -135,7 +153,7 @@
 <p>If we update this policy, we'll change the date on this page and announce significant changes in the app. The current version is always at this address.</p>
 
 <h2>Sources</h2>
-<p>Book data comes from Open Library (Internet Archive).</p>
+<p>Book data comes from Open Library (Internet Archive). Film data and posters come from TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
 
 </main>
 <footer>
