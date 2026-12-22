@@ -1,6 +1,6 @@
 # Duenda — gizlilik, kullanım koşulları ve destek
 
-Duenda Kişisel & Çift Ajandası uygulamasının App Store için gereken herkese açık sayfaları. GitHub Pages ile yayınlanır.
+Duenda: Yaşam Asistanı uygulamasının App Store için gereken herkese açık sayfaları. GitHub Pages ile yayınlanır.
 
 | Sayfa | Türkçe | English |
 |---|---|---|
